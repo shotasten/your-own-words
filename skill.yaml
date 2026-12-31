@@ -1,0 +1,5 @@
+name: your-own-words
+title: 日本語文章のAIくささチェックと推敲
+description: 日本語の文章について、記号や定型句の機械カウントと構文や談話の読み取りを組み合わせてAIくさい癖を指摘し、会社向け文書、スライド、ブログ、チャットのレジスターに合わせて、内容や確信の度合いを変えずに推敲するときに使う。
+category: Communication
+include_in_prompt: false
